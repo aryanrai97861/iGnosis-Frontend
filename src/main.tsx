@@ -3,6 +3,7 @@ import ReactDOM from 'react-dom/client'
 import { BrowserRouter } from 'react-router-dom'
 import App from './App'
 import './reset.css'
+import './styles.css'
 
 async function boot() {
 if (import.meta.env.DEV) {
